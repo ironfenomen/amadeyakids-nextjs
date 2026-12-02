@@ -1,0 +1,68 @@
+{
+  "name": "Атакишиева Валентина Алексеевна",
+  "path": "/vrachi-kliniki-amadeya-kids/atakishieva-valentina-alekseevna/",
+  "photo": "/doctors/atakishieva-valentina-alekseevna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/1064637-atakishieva/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=1064637",
+  "age": "До 18 лет",
+  "experience": "3 года",
+  "education": [
+    {
+      "year": 2023,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2023,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Базовое образование",
+      "training": false
+    }
+  ],
+  "specialty": "Педиатр",
+  "service": {
+    "label": "Приём педиатра",
+    "price": 2000,
+    "minutes": 20
+  },
+  "summary": "У педиатра можно обсудить кашель и насморк у ребёнка, а на плановом приёме — прибавку веса малыша и календарь прививок.",
+  "directions": [
+    {
+      "href": "/zapis-na-priem-k-vrachu-pediatru-v-stavropole/",
+      "title": "Приём педиатра"
+    }
+  ],
+  "consultationNotes": [],
+  "qualifications": [
+    "педиатр"
+  ],
+  "specialties": [
+    "педиатр"
+  ],
+  "practice": [
+    {
+      "title": "Когда нужен педиатр",
+      "items": [
+        "Ребёнок кашляет, жалуется на насморк или стал хуже есть.",
+        "На плановом осмотре можно обсудить рост и прибавку веса малыша, а также сроки прививок."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "service-11753",
+      "specialty": "педиатр",
+      "label": "Приём педиатра",
+      "visitType": "",
+      "age": "До 18 лет",
+      "price": 2000,
+      "minutes": 20
+    }
+  ],
+  "procedures": [],
+  "featured": "service-11753",
+  "reviews": []
+}

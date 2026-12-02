@@ -39,7 +39,7 @@ const THEME_JS = [
   "/redesign/ov-lite.js",
   "/vendor/swiper/swiper-bundle.min.js?ver=11.2.10",
   "/wp-content/themes/amadeya-kids-redesign/assets/js/cookie-consent.js?ver=1.0.1",
-  "/wp-content/themes/amadeya-kids-redesign/assets/js/modal-form.js?ver=1.0.3",
+  "/wp-content/themes/amadeya-kids-redesign/assets/js/modal-form.js?ver=20261201-program",
   "/wp-content/themes/amadeya-kids-redesign/assets/js/medflex-integration.js?ver=1.0.1",
   "/wp-content/themes/amadeya-kids-redesign/assets/js/specialist-list.js?ver=1.0.0",
 ];
@@ -51,6 +51,7 @@ const INIT_HOME = `(function(){var tries=0;function init(){try{if(!window.Swiper
    события до загрузки копятся в очереди ym.a (паттерн детокса/a26). */
 const METRIKA_BLOCK = `<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
+    if (location.pathname.replace(/\\/$/, "") !== "/podderzhka-semej-uchastnikov-svo") {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -66,6 +67,7 @@ const METRIKA_BLOCK = `<!-- Yandex.Metrika counter -->
         else { setTimeout(m.__ymLoad, 4000); }
     })(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
     ym(101957611,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+    }
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/101957611" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->`;
@@ -85,7 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
              без print→all flip и повторной стилизации при раннем скролле. */}
         <style dangerouslySetInnerHTML={{ __html: CRITICAL_CSS }} />
         {/* eslint-disable-next-line @next/next/no-css-tags */}
-        <link rel="stylesheet" href="/redesign/kids-bundle.min.css?v=20261110b" />
+        <link rel="stylesheet" href="/redesign/kids-bundle.min.css?v=20261126-owner672" />
       </head>
       <body>
         <noscript><div><img src="https://mc.yandex.ru/watch/101957611" style={{ position: "absolute", left: "-9999px" }} alt="" /></div></noscript>

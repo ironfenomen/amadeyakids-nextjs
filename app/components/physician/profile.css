@@ -1,0 +1,171 @@
+.doctor-profile {
+  --profile-rule: rgba(169,183,198,.26);
+  color: var(--parch);
+  font-family: var(--sans);
+}
+.container.doctor-profile { max-width: 1140px; }
+.profile-trail {
+  padding-top: calc(var(--hdr-h, 104px) + 65px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--mutedd);
+  font-size: 13px;
+}
+.profile-trail a { color: inherit; }
+.doctor-profile .profile-hero {
+  display: grid;
+  grid-template: "name photo" auto "intro photo" auto / minmax(0, 1fr) minmax(0, 34%);
+  justify-content: space-between;
+  gap: 0 clamp(20px, 3vw, 44px);
+  align-items: center;
+  text-align: left;
+  padding: 16px 0 24px;
+}
+.profile-name { grid-area: name; align-self: end; }
+.profile-intro { grid-area: intro; align-self: start; }
+.doctor-profile .profile-portrait {
+  grid-area: photo;
+  width: 100%;
+  max-width: 370px;
+  box-sizing: border-box;
+  margin: 0;
+  aspect-ratio: 3/4;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+}
+.doctor-profile .profile-portrait img { display: block; width: 100%; height: 100%; object-fit: contain; transform: none; }
+.profile-name .profile-role { color: var(--g2); font-size: 14px; font-weight: 500; margin: 0 0 9px; }
+.doctor-profile .profile-name h1 { font: 500 clamp(32px, 3vw, 43px)/1.13 var(--serif); letter-spacing: -.025em; margin: 0; }
+.profile-name .profile-experience { margin: 8px 0 0; color: var(--parch); font: 400 14px/1.45 var(--sans); }
+.profile-experience .profile-source { margin-left: 6px; text-decoration: underline; text-underline-offset: 3px; }
+.profile-intro .profile-lead, .profile-content p, .profile-place p, .patient-review blockquote {
+  color: var(--mutedd); font-size: 16px; line-height: 1.58;
+}
+.profile-intro .profile-lead { margin: 12px 0 16px; max-width: 48ch; }
+.profile-terms { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 16px; border-top: 1px solid var(--profile-rule); padding-top: 12px; }
+.profile-terms p { margin: 0; font-size: 15px; }
+.profile-terms p:first-child { font-size: 19px; }
+.profile-terms strong { white-space: nowrap; color: var(--g2); }
+.profile-intro .profile-address { margin: 5px 0 14px; color: var(--mutedd); font-size: 15px; }
+.profile-actions, .location-links { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 20px; }
+.doctor-profile .v36-btn { box-sizing: border-box; min-height: 46px; }
+.doctor-profile .v36-doc-phone { font: 500 17px/1.4 var(--sans); margin: 0; white-space: nowrap; }
+body:has(.doctor-profile) :is(a,button,summary):focus-visible { outline: 2px solid var(--g2); outline-offset: 3px; }
+html:has(.doctor-profile) { scroll-padding-top: calc(var(--hdr-h, 104px) + 70px); }
+.profile-section { display: grid; grid-template-columns: minmax(210px, .72fr) minmax(0, 1.28fr); gap: clamp(24px,5vw,80px); }
+.profile-section, .profile-place { border-top: 1px solid var(--profile-rule); padding: clamp(22px,3vw,38px) 0; }
+.doctor-profile :is(.profile-label,.profile-place) h2 { font: 500 clamp(24px,2.15vw,32px)/1.16 var(--serif); margin: 0; max-width: 18em; }
+.profile-label p { color: var(--mutedd); font-size: 14px; margin: 9px 0 0; }
+.profile-content { max-width: 68ch; }
+.profile-content p, .profile-place p { margin: 0 0 12px; }
+.profile-content h3 { font: 500 18px/1.45 var(--sans); margin: 0 0 10px; }
+.training-list { margin: 0 0 18px; padding: 0; list-style: none; }
+.training-list li { display: flex; align-items: baseline; gap: 18px; margin: 8px 0; color: var(--parch); }
+.training-list li > span { color: var(--g2); font: 500 16px/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.training-list small { font-size: 14px; color: var(--mutedd); display: block; }
+.doctor-profile .profile-link, .profile-content a {
+  color: var(--g2); text-decoration: underline; text-decoration-color: var(--golddeep); text-underline-offset: 4px;
+}
+.doctor-profile .profile-source { display: inline-block; color: var(--mutedd); font-size: 13px; text-decoration-color: var(--steel); }
+.doctor-profile summary { cursor: pointer; color: var(--g2); padding: 9px 0; line-height: 1.45; }
+.patient-review { border-left: 2px solid var(--steel); padding: 0 0 0 18px; margin: 0 0 25px; }
+.patient-review .patient-byline { display: flex; flex-wrap: wrap; gap: 4px 15px; align-items: baseline; margin-bottom: 9px; }
+.patient-byline strong { font-weight: 500; }
+.patient-byline time { font-size: 13px; color: var(--mutedd); }
+.patient-review .review-part { color: var(--g2); font-weight: 500; font-size: 13px; margin: 8px 0 2px; }
+.patient-review blockquote { padding: 0; margin: 0; border: 0; color: var(--parch); font-family: var(--sans); font-style: normal; white-space: pre-line; }
+.patient-review .profile-source { margin-top: 8px; }
+.review-expand summary, .more-reviews summary { font-size: 14px; }
+.doctor-profile details:not([open]) > summary .when-open, .doctor-profile details[open] > summary .when-closed { display: none; }
+.more-reviews > summary { border: 1px solid var(--steel); padding: 10px 16px; width: fit-content; }
+.more-reviews[open] > summary { margin-bottom: 20px; }
+.profile-place { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.profile-place p { margin: 8px 0; }
+.profile-place .profile-booking { max-width: 510px; }
+.profile-place .profile-actions .v36-btn-p { background: var(--gold); border-color: var(--gold); color: var(--abyss); }
+.profile-place .profile-actions .v36-btn-p:hover { background: var(--g2); border-color: var(--g2); }
+.profile-actions .v36-btn { padding-inline: 20px; text-align: center; }
+.profile-reasons { margin: 0 0 10px; padding-left: 1.15em; list-style: disc; color: var(--parch); line-height: 1.6; }
+.profile-reasons li { padding-left: .25em; margin: 0 0 4px; }
+.profile-reasons li::marker { color: var(--g2); }
+.profile-content .training-heading { border-top: 1px solid var(--profile-rule); padding-top: 13px; color: var(--g2); }
+body:has(.doctor-profile) .cookie-consent:not(.cookie-consent--visible) { visibility: hidden; }
+@media (max-width: 1023px) {
+  .profile-trail { padding-top: calc(var(--hdr-h, 70px) + 12px); }
+  html:has(.doctor-profile) { scroll-padding-top: calc(var(--hdr-h, 70px) + 14px); }
+}
+@media (max-width: 700px) {
+  .profile-trail { padding-top: calc(max(74px, var(--hdr-h, 74px)) + 12px); font-size: 12px; gap: 6px; }
+  .doctor-profile .profile-hero { grid-template: "name photo" auto "intro intro" auto / minmax(0, 1fr) 34%; padding: 15px 0 22px; gap: 0 13px; }
+  .profile-name { align-self: center; }
+  .profile-name .profile-role { font-size: 12px; margin-bottom: 6px; }
+  .doctor-profile .profile-name h1 { font-size: clamp(26px, 7.3vw, 37px); }
+  .profile-intro .profile-lead { margin: 12px 0; }
+  .profile-actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .profile-actions .v36-btn { padding: 9px 6px; font-size: 11px; line-height: 1.45; letter-spacing: .055em; }
+  .profile-section { display: block; }
+  .profile-label { margin-bottom: 15px; }
+  .profile-place { flex-direction: column; align-items: start; }
+  body:has(.doctor-profile) .v36-mmenu-acts [data-a26-modal] { display: none; }
+  body:has(.doctor-profile) .v36-mmenu-tel::before { content: "Записаться по телефону"; display: block; font: 500 13px/1.5 var(--sans); color: var(--g2); }
+  body:has(.doctor-profile) .fixed-whatsapp { display: none !important; }
+  body:has(.doctor-profile) .header-phone { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding-inline: 4px; }
+  body:has(.doctor-profile) .header-phone::before { content: "Записаться по телефону"; color: var(--g2); font-size: 11px; font-weight: 500; line-height: 1.5; }
+}
+
+body:has(.doctor-profile), body:has(.doctor-profile) .__wrapper { min-width: 0 !important; }
+@media (max-width: 379px) {
+  body:has(.doctor-profile) .header-items {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "logo menu" "phone phone";
+    align-items: center;
+    gap: 0 12px;
+    padding-block: 4px;
+  }
+  body:has(.doctor-profile) .header-item-logo { grid-area: logo; justify-self: start; }
+  body:has(.doctor-profile) .header-menu-button { grid-area: menu; width: 44px; height: 44px; margin: 0; }
+  body:has(.doctor-profile) .header-menu-button .menu-button { margin: 0; }
+  body:has(.doctor-profile) .header-item-phones { grid-area: phone; justify-self: start; margin: 0; }
+  body:has(.doctor-profile) .header-phone {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 8px;
+    padding-inline: 0;
+  }
+  .doctor-profile .profile-name h1 { font-size: 24px; }
+  .profile-actions .v36-btn { white-space: normal; padding-inline: 8px; letter-spacing: .035em; }
+  .profile-intro { display: flex; flex-direction: column; margin-top: 12px; }
+  .profile-intro .profile-lead { order: 1; margin: 12px 0 0; }
+}
+
+.doctor-profile .profile-name h1 { overflow-wrap: anywhere; }
+
+@media (max-width: 700px) {
+  body:has(.doctor-profile) .v36-mmenu-acts [data-kids-modal] { display: none; }
+}
+
+@media (max-width: 379px) {
+  .doctor-profile .profile-terms { padding-top: 6px; gap: 2px 8px; }
+  .doctor-profile .profile-terms p:first-child { font-size: 17px; line-height: 1.35; }
+  .doctor-profile .profile-intro .profile-address { margin: 3px 0 8px; }
+}
+
+.profile-name .profile-position { margin-bottom: 4px; }
+.profile-specialties::first-letter, .profile-qualifications::first-letter { text-transform: uppercase; }
+.profile-practice-group + .profile-practice-group { margin-top: 18px; }
+.profile-service-list { list-style: none; padding: 0; margin: 0 0 18px; }
+.profile-service-list li { padding: 10px 0; border-bottom: 1px solid var(--profile-rule); overflow-wrap: anywhere; }
+.profile-service-list li:first-child { padding-top: 0; }
+.profile-service-list strong, .profile-service-list span { display: block; line-height: 1.5; }
+.profile-service-list strong { font-weight: 500; }
+.profile-service-list span { color: var(--mutedd); font-size: 15px; }
+@media (max-width: 379px) {
+  .doctor-profile .profile-intro { margin-top: 3px; }
+  .doctor-profile .profile-name .profile-role { line-height: 1.35; }
+}

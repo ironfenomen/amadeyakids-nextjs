@@ -1,8 +1,14 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { isPhysicianPath } from "@/lib/physician-paths";
+
 /* AMADEYA KIDS Header — Core-shell разметка (классы Web Core: .header/.nav/.menu-wrapper),
    содержимое — детской клиники (меню/телефон/адрес — frozen из prod).
    Логотип: canonical знак mark.webp (LOCKED, Core) + текстовый кикер «Амадея Кидс»
    (норматив логотипа, решение J-3). Поведение: ov-lite.js (бургер) + world.js (Core, меню v2.1). */
 export default function Header() {
+  const physician = isPhysicianPath(usePathname());
   return (
     <div dangerouslySetInnerHTML={{ __html: `<header>
       <div class="header">
@@ -30,7 +36,7 @@ export default function Header() {
               </div>
 
               <div class="header-item header-item-button">
-                <a class="button" href="javascript:;" id="cta-link">Вызвать врача</a>
+                ${physician ? '<a class="button" href="tel:+79886271777">Записаться по телефону</a>' : '<a class="button" href="javascript:;" id="cta-link">Вызвать врача</a>'}
               </div>
 
               <div class="header-item header-menu-button __wn1024">

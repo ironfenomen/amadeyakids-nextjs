@@ -1,0 +1,90 @@
+{
+  "name": "Римиханова Луиза Римихановна",
+  "path": "/vrachi-kliniki-amadeya-kids/rimikhanova-luiza-rimikhanovna/",
+  "photo": "/doctors/rimikhanova-luiza-rimikhanovna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/634527-rimihanova/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=634527",
+  "age": "До 18 лет",
+  "experience": "17 лет",
+  "education": [
+    {
+      "year": 2009,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Базовое образование",
+      "training": false
+    },
+    {
+      "year": 2011,
+      "subject": "Урология",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Ординатура",
+      "training": false
+    },
+    {
+      "year": 2017,
+      "subject": "Урология",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "Ультразвуковая диагностика",
+      "school": "Учебный центр «Профи»",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "Урология",
+      "school": "Межрегиональный Научно-Технический Университет",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "«Урология», Межрегиональный научно-технический университет, г. Рязань",
+      "school": "",
+      "kind": "",
+      "training": true
+    }
+  ],
+  "specialty": "Детский уролог",
+  "service": null,
+  "summary": "Луиза Римихановна принимает детей и подростков с урологическими вопросами, в том числе по поводу инфекций мочевых путей и фимоза.",
+  "directions": [],
+  "consultationNotes": [],
+  "qualifications": [
+    "детский уролог",
+    "уролог",
+    "андролог",
+    "детский андролог"
+  ],
+  "specialties": [
+    "детский уролог"
+  ],
+  "practice": [
+    {
+      "title": "Детская урология",
+      "items": [
+        "К детскому урологу можно прийти с вопросом о повторных инфекциях мочевых путей.",
+        "Можно обсудить установленный у ребёнка фимоз."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "consultation-1",
+      "specialty": "детский уролог",
+      "label": "Консультация детского уролога",
+      "visitType": "",
+      "age": "До 18 лет",
+      "price": null,
+      "minutes": null
+    }
+  ],
+  "procedures": [],
+  "featured": "consultation-1",
+  "reviews": []
+}

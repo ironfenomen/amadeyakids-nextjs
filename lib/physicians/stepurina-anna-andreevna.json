@@ -1,0 +1,71 @@
+{
+  "name": "Степурина Анна Андреевна",
+  "path": "/vrachi-kliniki-amadeya-kids/stepurina-anna-andreevna/",
+  "photo": "/doctors/stepurina-anna-andreevna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/622100-stepurina/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=622100&source=4",
+  "age": "До 90 лет",
+  "experience": "19 лет",
+  "education": [
+    {
+      "year": 2007,
+      "subject": "Лечебное дело",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Базовое образование",
+      "training": false
+    },
+    {
+      "year": 2009,
+      "subject": "Оториноларингология",
+      "school": "Санкт-Петербургская Медицинская академия последипломного образования (СПбМАПО)",
+      "kind": "Ординатура",
+      "training": false
+    },
+    {
+      "year": 2014,
+      "subject": "Оториноларингология",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Повышение квалификации",
+      "training": true
+    }
+  ],
+  "specialty": "Детский оториноларинголог",
+  "service": {
+    "label": "Приём оториноларинголога",
+    "price": 2000,
+    "minutes": 30
+  },
+  "summary": "На детском ЛОР-приёме можно обсудить с Анной Андреевной аденоиды, затруднённое носовое дыхание и повторные отиты.",
+  "directions": [],
+  "consultationNotes": [],
+  "qualifications": [
+    "детский оториноларинголог",
+    "оториноларинголог"
+  ],
+  "specialties": [
+    "детский оториноларинголог",
+    "оториноларинголог"
+  ],
+  "practice": [
+    {
+      "title": "Детский ЛОР",
+      "items": [
+        "С Анной Андреевной можно обсудить затруднённое носовое дыхание при аденоидах или повторяющиеся отиты у ребёнка."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "service-4419",
+      "specialty": "детский оториноларинголог",
+      "label": "Приём оториноларинголога",
+      "visitType": "",
+      "age": "До 90 лет",
+      "price": 2000,
+      "minutes": 30
+    }
+  ],
+  "procedures": [],
+  "featured": "service-4419",
+  "reviews": []
+}

@@ -394,7 +394,7 @@ const pageContent = `<main>
                         </div>
                     </div>
                     <div class="map-wrap">
-                        <iframe loading="lazy" title="Карта проезда — Детская клиника «Амадея Кидс»" data-src="https://yandex.ru/map-widget/v1/?um=constructor%3Aff54c15c03d1d03c9ba97adfd4ef6fdad7925212baa99bae88d52f19a6edc76d&amp;source=constructor" width="100%" height="100%" frameborder="0"></iframe>
+                        <iframe loading="lazy" title="Карта проезда — Детская клиника «Амадея Кидс»" data-src="/map/?lon=41.9154173620298&amp;lat=44.99874844483979&amp;zoom=17&amp;markerLon=41.915364&amp;markerLat=44.998656&amp;title=%C2%AB%D0%90%D0%BC%D0%B0%D0%B4%D0%B5%D1%8F%20%D0%9A%D0%B8%D0%B4%D1%81%C2%BB&amp;address=%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2045-%D1%8F%20%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%2C%2026" width="100%" height="100%" frameborder="0"></iframe>
                     </div>
                 </div>
             </div>

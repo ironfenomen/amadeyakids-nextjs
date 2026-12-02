@@ -5,6 +5,17 @@ import type { NextConfig } from "next";
 // rewrites — production does 301, so we use permanent redirects.
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  async headers() {
+    return [
+      {
+        source: "/podderzhka-semej-uchastnikov-svo/",
+        headers: [
+          { key: "Referrer-Policy", value: "no-referrer" },
+          { key: "Content-Security-Policy", value: "script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; frame-src 'self'; form-action 'self'" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
       { source: "/allergist-immunologist/", destination: "/detskij-allergolog-immunolog-v-stavropole/", permanent: true },

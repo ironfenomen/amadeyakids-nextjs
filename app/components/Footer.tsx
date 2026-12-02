@@ -1,14 +1,21 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { isPhysicianPath } from "@/lib/physician-paths";
+
 /* AMADEYA KIDS Footer — Core-shell разметка (v36-final CTA + footer-items грамматика канона),
    содержимое — детской клиники (frozen из prod: реквизиты, контакты, дисклеймеры).
    Cookie: .cookie-consent + cookie-consent.js (site). MedFlex: round-виджет + integration
    (site; контур записи — KEEP AS KIDS OVERRIDE). */
 export default function Footer() {
+  const pathname = usePathname();
+  const physician = isPhysicianPath(pathname) || pathname.replace(/\/$/, "") === "/podderzhka-semej-uchastnikov-svo";
   return (
     <div dangerouslySetInnerHTML={{ __html: `<footer data-gx="50%" data-gy="50%" data-ms=".85" data-mo=".11">
       <div class="__container">
         <div class="__side-padding">
           <div class="footer">
-            <div class="v36-final">
+            ${physician ? "" : `<div class="v36-final">
               <h2 class="v36-final-title">Запишитесь <em>на приём</em></h2>
               <p class="v36-final-sub">Вы можете вызвать врача на дом. Для этого просто свяжитесь<br>с нами по телефону или оставьте заявку на сайте.</p>
               <div class="v36-final-acts">
@@ -16,7 +23,7 @@ export default function Footer() {
                 <a class="v36-btn v36-btn-w" href="tel:+79886271777">Позвонить</a>
               </div>
               <a class="v36-final-phone" href="tel:+79886271777">+7 (988) 627-17-77</a>
-            </div>
+            </div>`}
 
             <div class="footer-items __line-blocks _column _row-w1024">
               <div class="footer-item footer-logo">
@@ -48,6 +55,7 @@ export default function Footer() {
               <div class="footer-copyright">© 2026, «Детская клиника Амадея Кидс»</div>
               <div class="footer-low-menu">
                 <a href="/privacy-policy/" target="_blank">Политики обработки персональных данных</a>
+                <a href="/podderzhka-semej-uchastnikov-svo/">Социальная программа «Рядом с вами»</a>
                 <a href="/personal-data-consent/" target="_blank">Согласие на обработку персональных данных</a>
                 <a href="/cookie-policy/" target="_blank">Политика использования cookie</a>
               </div>

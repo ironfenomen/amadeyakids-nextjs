@@ -2,8 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /_next/
+Allow: /_next/static/
 Disallow: /elementor-1034/
-Disallow: /elementor-1212/
 Disallow: /elementor-1224/
 Disallow: *?elementor-preview=
 
@@ -11,6 +11,14 @@ Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid
 Clean-param: elementor-preview&ver /
 
 User-agent: Yandex
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Allow: /_next/static/
+Disallow: /elementor-1034/
+Disallow: /elementor-1224/
+Disallow: *?elementor-preview=
+
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&openstat&from /
 Clean-param: elementor-preview&ver /
 
